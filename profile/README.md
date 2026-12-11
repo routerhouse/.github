@@ -33,10 +33,17 @@ npm packages and hosted SDK builds: coming soon. The OpenAPI 3.1 spec is at [api
 | <img src="./icons/venues.svg" width="16" height="16" alt=""> [Venues](https://app.routerhouse.xyz/venues/) | <img src="./icons/list.svg" width="16" height="16" alt=""> [List your venue](https://app.routerhouse.xyz/list/) |
 | <img src="./icons/pricing.svg" width="16" height="16" alt=""> [Pricing](https://app.routerhouse.xyz/pricing/) | <img src="./icons/status.svg" width="16" height="16" alt=""> [Status](https://status.routerhouse.xyz/) |
 
+### Community
+
+<p>
+  <img src="./social/telegram.svg" width="16" height="16" alt=""> <a href="https://t.me/Router_House">Telegram: news</a> &nbsp;
+  <img src="./social/telegram.svg" width="16" height="16" alt=""> <a href="https://t.me/routerhousebot">Telegram bot</a>
+</p>
+
 <!--
-Socials: switch on once the accounts exist and are confirmed as RouterHouse's own.
-| <img src="./icons/x.svg" width="16" height="16" alt=""> [X](https://x.com/<handle>) | <img src="./icons/telegram.svg" width="16" height="16" alt=""> [Telegram](https://t.me/<channel>) |
+X: switch on once the account exists and is confirmed as RouterHouse's own.
 -->
+
 
 ### Chains
 
@@ -59,6 +66,7 @@ Socials: switch on once the accounts exist and are confirmed as RouterHouse's ow
 - **Webhooks.** Signed `order.filled`, `order.failed` and `order.expired` events.
 - **Tokenised stocks.** Stock token quotes and orders on Robinhood Chain, BNB Chain and Base, with a reference-price guard.
 - **Free to integrate.** One Gully RPC key for RPC, the Chain API and the router.
+- **Telegram bot.** Quotes and alerts (opening soon).
 
 Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
 
