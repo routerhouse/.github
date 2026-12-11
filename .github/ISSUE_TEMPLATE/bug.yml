@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in RouterHouse does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Do not post private keys, API keys or secrets. For security problems email team@gullylabs.xyz instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options: [API, SDK or CLI, Widget, App or dashboard, Docs, Other]
+    validations:
+      required: true
+  - type: input
+    id: chain
+    attributes:
+      label: Chain
+      placeholder: Base, BNB Chain, Robinhood Chain, Kinetiq Elysium, Anubis, Solana
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: The request (URL or code), with the requestId from the API answer if there is one.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version or commit

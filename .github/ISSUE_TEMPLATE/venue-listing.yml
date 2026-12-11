@@ -1,0 +1,47 @@
+name: Venue listing request
+description: Ask for a DEX or launchpad to be routed by RouterHouse.
+labels: ["venue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The fastest way to apply is the form at https://app.routerhouse.xyz/list/. Every venue is reviewed against the same checks, and paying never changes routes.
+  - type: input
+    id: name
+    attributes:
+      label: Venue name
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Official website
+    validations:
+      required: true
+  - type: input
+    id: chain
+    attributes:
+      label: Chain(s)
+    validations:
+      required: true
+  - type: textarea
+    id: contracts
+    attributes:
+      label: Contracts
+      description: Router, factory and quoter addresses per chain, with links to their verified source.
+    validations:
+      required: true
+  - type: textarea
+    id: admin
+    attributes:
+      label: Admin and upgrade powers
+      description: Who can change fees or upgrade the contracts, and any time delay on those changes.
+  - type: input
+    id: pool
+    attributes:
+      label: A pool to test with
+      description: An active pool address with real liquidity.
+  - type: input
+    id: contact
+    attributes:
+      label: How to reach you
