@@ -1,10 +1,48 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-  <img alt="RouterHouse. One order. Every venue compared." src="./banner-dark.svg" width="100%">
-</picture>
+<!-- Art: made by routerhouse-sdk tools/brand/github.mjs (brand/github), copied into ./art. -->
+<a href="https://routerhouse.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./art/org-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="./art/org-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./art/org-dark.svg">
+    <img alt="RouterHouse by Gully Core. One swap API. Every venue compared. Quotes, unsigned orders and webhooks on six chains. Your user signs in their own wallet." src="./art/org-light.svg" width="100%">
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://routerhouse.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/website-dark.svg"><img alt="Website: routerhouse.xyz" src="./art/buttons/website-light.svg" height="40"></picture></a>
+  <a href="https://app.routerhouse.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/app-dark.svg"><img alt="Open the app" src="./art/buttons/app-light.svg" height="40"></picture></a>
+  <a href="https://docs.routerhouse.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/docs-dark.svg"><img alt="Docs" src="./art/buttons/docs-light.svg" height="40"></picture></a>
+  <a href="https://docs.routerhouse.xyz/api-reference/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/api-dark.svg"><img alt="API reference" src="./art/buttons/api-light.svg" height="40"></picture></a>
+  <a href="https://status.routerhouse.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/status-dark.svg"><img alt="Status" src="./art/buttons/status-light.svg" height="40"></picture></a>
+  <a href="https://x.com/RouterHouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/x-dark.svg"><img alt="RouterHouse on X" src="./art/buttons/x-light.svg" height="40"></picture></a>
+  <a href="https://t.me/Router_House"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/telegram-dark.svg"><img alt="Telegram channel" src="./art/buttons/telegram-light.svg" height="40"></picture></a>
+  <a href="https://t.me/routerhousebot"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/bot-dark.svg"><img alt="Telegram bot" src="./art/buttons/bot-light.svg" height="40"></picture></a>
+  <a href="https://github.com/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/github-dark.svg"><img alt="RouterHouse on GitHub" src="./art/buttons/github-light.svg" height="40"></picture></a>
+  <a href="https://www.npmjs.com/org/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/npm-dark.svg"><img alt="npm: soon, nothing is published yet" src="./art/buttons/npm-light.svg" height="40"></picture></a>
+</p>
 
 **RouterHouse is a swap router for developers.** Send one request and get a route that compares every venue we serve on that chain, ranked on what you receive after network fees, plus an order your user signs in their own wallet.
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./art/how-it-works-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="./art/how-it-works-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./art/how-it-works-dark.svg">
+  <img alt="How RouterHouse works: 1 your app asks for a quote, 2 RouterHouse compares every venue on the chain ranked after fees, 3 you get one unsigned order simulated first, 4 your user signs in their own wallet." src="./art/how-it-works-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./art/chains-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="./art/chains-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./art/chains-dark.svg">
+  <img alt="Live on six chains: Base, BNB Chain, Robinhood Chain, Kinetiq Elysium, Solana, Anubis." src="./art/chains-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./art/features-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="./art/features-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./art/features-dark.svg">
+  <img alt="What RouterHouse does today: every venue compared, ranked on what you receive after fees, price and token checks, your user signs, webhooks, free to integrate." src="./art/features-light.svg" width="100%">
+</picture>
 
 ### Quick start
 
@@ -22,53 +60,9 @@ The answer holds the chosen route, `venues[]` (every venue compared, sorted on `
 curl https://api.routerhouse.xyz/v1/chains
 ```
 
-npm packages and hosted SDK builds: coming soon. The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
+SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages: soon, nothing is published yet). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
 
-### Links
-
-| | |
-|---|---|
-| <img src="./icons/site.svg" width="16" height="16" alt=""> [routerhouse.xyz](https://routerhouse.xyz) | <img src="./icons/app.svg" width="16" height="16" alt=""> [App and dashboard](https://app.routerhouse.xyz/dashboard/) |
-| <img src="./icons/docs.svg" width="16" height="16" alt=""> [Docs](https://docs.routerhouse.xyz/) | <img src="./icons/api.svg" width="16" height="16" alt=""> [API reference](https://docs.routerhouse.xyz/api-reference/) |
-| <img src="./icons/venues.svg" width="16" height="16" alt=""> [Venues](https://app.routerhouse.xyz/venues/) | <img src="./icons/list.svg" width="16" height="16" alt=""> [List your venue](https://app.routerhouse.xyz/list/) |
-| <img src="./icons/pricing.svg" width="16" height="16" alt=""> [Pricing](https://app.routerhouse.xyz/pricing/) | <img src="./icons/status.svg" width="16" height="16" alt=""> [Status](https://status.routerhouse.xyz/) |
-
-### Community
-
-<p>
-  <img src="./social/telegram.svg" width="16" height="16" alt=""> <a href="https://t.me/Router_House">Telegram: news</a> &nbsp;
-  <img src="./social/telegram.svg" width="16" height="16" alt=""> <a href="https://t.me/routerhousebot">Telegram bot</a>
-</p>
-
-<!--
-X: switch on once the account exists and is confirmed as RouterHouse's own.
--->
-
-
-### Chains
-
-<p>
-  <img src="./chains/base.svg" width="20" height="20" alt=""> Base ·
-  <img src="./chains/bnb.svg" width="20" height="20" alt=""> BNB Chain ·
-  <img src="./chains/robinhood.svg" width="20" height="20" alt=""> Robinhood Chain ·
-  <img src="./chains/elysium.svg" width="20" height="20" alt=""> Kinetiq Elysium ·
-  Anubis ·
-  <img src="./chains/solana.svg" width="20" height="20" alt=""> Solana
-</p>
-
-### What it does today
-
-- **Every venue compared.** Each quote lists the venues it checked and how each one compares with the chosen route.
-- **Ranked on what you receive.** Routes are ranked on the amount out minus that route's network fee.
-- **Fair-price check.** Each quote is compared with an independent price, and a route too far from it is refused.
-- **Token safety check.** Transfer tax, blocked sells and thin liquidity are flagged before signing.
-- **Your user signs.** Orders come back as unsigned transactions, simulated first. Approvals are exact and end with the swap.
-- **Webhooks.** Signed `order.filled`, `order.failed` and `order.expired` events.
-- **Tokenised stocks.** Stock token quotes and orders on Robinhood Chain, BNB Chain and Base, with a reference-price guard.
-- **Free to integrate.** One Gully RPC key for RPC, the Chain API and the router.
-- **Telegram bot.** Quotes and alerts (opening soon).
-
-Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
+Also today: tokenised stock quotes and orders on Robinhood Chain, BNB Chain and Base with a reference-price guard, and the [Telegram bot](https://t.me/routerhousebot) for quotes. Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
 
 ---
 
