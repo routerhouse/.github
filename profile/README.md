@@ -17,6 +17,9 @@
   <a href="https://x.com/RouterHouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/x-dark.svg"><img alt="RouterHouse on X" src="./art/buttons/x-light.svg" height="40"></picture></a>
   <a href="https://t.me/Router_House"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/telegram-dark.svg"><img alt="Telegram channel" src="./art/buttons/telegram-light.svg" height="40"></picture></a>
   <a href="https://t.me/routerhousebot"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/bot-dark.svg"><img alt="Telegram bot" src="./art/buttons/bot-light.svg" height="40"></picture></a>
+  <a href="https://discord.gg/nN5ZBJpZVm"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/discord-dark.svg"><img alt="RouterHouse on Discord" src="./art/buttons/discord-light.svg" height="40"></picture></a>
+  <a href="https://medium.com/@routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/medium-dark.svg"><img alt="RouterHouse on Medium" src="./art/buttons/medium-light.svg" height="40"></picture></a>
+  <a href="https://www.facebook.com/routerhouseapp/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/facebook-dark.svg"><img alt="RouterHouse on Facebook" src="./art/buttons/facebook-light.svg" height="40"></picture></a>
   <a href="https://github.com/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/github-dark.svg"><img alt="RouterHouse on GitHub" src="./art/buttons/github-light.svg" height="40"></picture></a>
   <a href="https://www.npmjs.com/org/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/npm-dark.svg"><img alt="npm: soon, nothing is published yet" src="./art/buttons/npm-light.svg" height="40"></picture></a>
 </p>
