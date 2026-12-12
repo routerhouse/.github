@@ -60,7 +60,7 @@ The answer holds the chosen route, `venues[]` (every venue compared, sorted on `
 curl https://api.routerhouse.xyz/v1/chains
 ```
 
-SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages: soon, nothing is published yet). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
+SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages: soon, nothing is published yet). Swap apps you can copy (template repo): [examples](https://github.com/routerhouse/examples). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
 
 Also today: tokenised stock quotes and orders on Robinhood Chain, BNB Chain and Base with a reference-price guard, and the [Telegram bot](https://t.me/routerhousebot) for quotes. Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
 
