@@ -14,6 +14,7 @@
   <a href="https://docs.routerhouse.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/docs-dark.svg"><img alt="Docs" src="./art/buttons/docs-light.svg" height="40"></picture></a>
   <a href="https://docs.routerhouse.xyz/api-reference/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/api-dark.svg"><img alt="API reference" src="./art/buttons/api-light.svg" height="40"></picture></a>
   <a href="https://status.routerhouse.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/status-dark.svg"><img alt="Status" src="./art/buttons/status-light.svg" height="40"></picture></a>
+  <a href="https://demo.routerhouse.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/demos-dark.svg"><img alt="Live demos" src="./art/buttons/demos-light.svg" height="40"></picture></a>
   <a href="https://x.com/RouterHouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/x-dark.svg"><img alt="RouterHouse on X" src="./art/buttons/x-light.svg" height="40"></picture></a>
   <a href="https://t.me/Router_House"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/telegram-dark.svg"><img alt="Telegram channel" src="./art/buttons/telegram-light.svg" height="40"></picture></a>
   <a href="https://t.me/routerhousebot"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/bot-dark.svg"><img alt="Telegram bot" src="./art/buttons/bot-light.svg" height="40"></picture></a>
@@ -47,6 +48,35 @@
   <img alt="What RouterHouse does today: every venue compared, ranked on what you receive after fees, price and token checks, your user signs, webhooks, free to integrate." src="./art/features-light.svg" width="100%">
 </picture>
 
+### Live today and soon
+
+Every Live row was checked against api.routerhouse.xyz on 2026-12-12.
+
+| | Feature | What |
+|---|---|---|
+| **Live** | Chains | Base, BNB Chain, Robinhood Chain, Kinetiq Elysium, Solana and Anubis (`GET /v1/chains`) |
+| **Live** | Venue comparison | Every quote lists the venues it compared, ranked on `netOutAmount`: what you receive after that route's network fee |
+| **Live** | Price and token checks | A fair-price check and token safety checks on every quote, before anyone signs |
+| **Live** | Unsigned orders | Simulated first; your user signs in their own wallet. `batch=true` returns approvals and the swap as one batch |
+| **Live** | Tokenised stock orders | Robinhood Chain, BNB Chain and Base, with a reference-price guard (`/v1/stocks`) |
+| **Live** | Exact output | `amountOut` / `swapMode=ExactOut`: ask for the amount to receive (EVM chains) |
+| **Live** | Multi-recipient payouts | `recipients` on `/v1/order`: up to 50 wallets paid from one swap (EVM chains) |
+| **Live** | Order stream | `wss://api.routerhouse.xyz/v1/stream`: your own orders as they happen (API key) |
+| **Live** | Webhooks | Signed `order.filled`, `order.failed` and `order.expired` events, retries and a delivery log |
+| **Live** | Launchpad data API | `/v1/launchpad/*`: a token's trades, candles and holders, with `coverage` per chain |
+| **Live** | Solana | DEEP (DeepSwap, DEEP Curve), Raydium and Meteora; the Solana integrator fee; sell all and get the account deposit back (`closeInputAccount`) |
+| **Live** | Live demos | Working swap apps on [demo.routerhouse.xyz](https://demo.routerhouse.xyz): your own wallet signs |
+| **Live** | Telegram bot | [@routerhousebot](https://t.me/routerhousebot): quotes, chains and live status |
+| **Live** | Founding integrators | The first 25 apps: 30 days of router fees paid back as a rebate and a 20 % referral share for the first year (both booked from day one, paid when payouts open) |
+| **Soon** | Ethereum and Arbitrum | Swaps open after the RouterHouse router is switched on there |
+| **Soon** | Gasless Solana sells | Already running in the RouterHouse Solana router; not yet an option on api.routerhouse.xyz |
+| **Soon** | EVM integrator fee | Opens with the RouterHouse router v2 (the SDK answers `NOT_OPEN_YET` meanwhile) |
+| **Soon** | Cross-chain orders | Built, not open |
+| **Soon** | Signed limit orders and DCA | Built, not open |
+| **Soon** | x402 pay per call | Built, switched off |
+| **Soon** | RouterHouse Wallet | Not open yet |
+| **Soon** | npm packages | Nothing is published yet; use the hosted builds (`https://routerhouse.xyz/sdk/manifest.json`) or a clone |
+
 ### Quick start
 
 Ask for a quote. No key is needed to try it (keyless calls are rate limited per IP address).
@@ -65,7 +95,7 @@ curl https://api.routerhouse.xyz/v1/chains
 
 SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages: soon, nothing is published yet). Swap apps you can copy (template repo): [examples](https://github.com/routerhouse/examples). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
 
-Also today: tokenised stock quotes and orders on Robinhood Chain, BNB Chain and Base with a reference-price guard, and the [Telegram bot](https://t.me/routerhousebot) for quotes. Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
+Try it running: every example works live on [demo.routerhouse.xyz](https://demo.routerhouse.xyz), and the [Telegram bot](https://t.me/routerhousebot) answers quotes. Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
 
 ---
 
