@@ -22,7 +22,7 @@
   <a href="https://medium.com/@routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/medium-dark.svg"><img alt="RouterHouse on Medium" src="./art/buttons/medium-light.svg" height="40"></picture></a>
   <a href="https://www.facebook.com/routerhouseapp/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/facebook-dark.svg"><img alt="RouterHouse on Facebook" src="./art/buttons/facebook-light.svg" height="40"></picture></a>
   <a href="https://github.com/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/github-dark.svg"><img alt="RouterHouse on GitHub" src="./art/buttons/github-light.svg" height="40"></picture></a>
-  <a href="https://www.npmjs.com/org/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/npm-dark.svg"><img alt="npm: soon, nothing is published yet" src="./art/buttons/npm-light.svg" height="40"></picture></a>
+  <a href="https://www.npmjs.com/org/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/npm-dark.svg"><img alt="The RouterHouse packages on npm" src="./art/buttons/npm-light.svg" height="40"></picture></a>
 </p>
 
 **RouterHouse is a swap router for developers.** Send one request and get a route that compares every venue we serve on that chain, ranked on what you receive after network fees, plus an order your user signs in their own wallet.
@@ -75,7 +75,7 @@ Every Live row was checked against api.routerhouse.xyz on 2026-12-12.
 | **Soon** | Signed limit orders and DCA | Built, not open |
 | **Soon** | x402 pay per call | Built, switched off |
 | **Soon** | RouterHouse Wallet | Not open yet |
-| **Soon** | npm packages | Nothing is published yet; use the hosted builds (`https://routerhouse.xyz/sdk/manifest.json`) or a clone |
+| **Live** | npm packages | `@routerhouse/sdk`, `@routerhouse/react`, `@routerhouse/widget`, `@routerhouse/react-native`, `@routerhouse/mcp`, `routerhouse` (CLI) and `create-routerhouse`, v0.2.1 on npm (`@routerhouse/stealth` stays unpublished) |
 
 ### Quick start
 
@@ -93,7 +93,7 @@ The answer holds the chosen route, `venues[]` (every venue compared, sorted on `
 curl https://api.routerhouse.xyz/v1/chains
 ```
 
-SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages: soon, nothing is published yet). Swap apps you can copy (template repo): [examples](https://github.com/routerhouse/examples). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
+SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages under [@routerhouse](https://www.npmjs.com/org/routerhouse), v0.2.1). Swap apps you can copy (template repo): [examples](https://github.com/routerhouse/examples). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
 
 Try it running: every example works live on [demo.routerhouse.xyz](https://demo.routerhouse.xyz), and the [Telegram bot](https://t.me/routerhousebot) answers quotes. Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
 
