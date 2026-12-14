@@ -33,7 +33,7 @@
   <a href="https://routerhouse.substack.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/substack-dark.svg"><img alt="RouterHouse on Substack" src="./art/buttons/substack-light.svg" height="40"></picture></a>
   <a href="https://linktr.ee/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/linktree-dark.svg"><img alt="All RouterHouse links (Linktree)" src="./art/buttons/linktree-light.svg" height="40"></picture></a>
   <a href="https://demo.routerhouse.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/demos-dark.svg"><img alt="Live demos" src="./art/buttons/demos-light.svg" height="40"></picture></a>
-  <a href="https://www.npmjs.com/org/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/npm-dark.svg"><img alt="npm v0.2.1: the RouterHouse packages on npm" src="./art/buttons/npm-light.svg" height="40"></picture></a>
+  <a href="https://www.npmjs.com/org/routerhouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/buttons/npm-dark.svg"><img alt="npm v0.3.0: the RouterHouse packages on npm" src="./art/buttons/npm-light.svg" height="40"></picture></a>
 </p>
 
 **RouterHouse is a swap router for developers.** Send one request and get a route that compares every venue we serve on that chain, ranked on what you receive after network fees, plus an order your user signs in their own wallet.
@@ -61,7 +61,7 @@
 
 ### Live today and soon
 
-Every Live row was checked against api.routerhouse.xyz on 2026-12-12.
+The Live and Soon rows are the same list as the routerhouse-sdk README, from the RouterHouse feature manifest.
 
 | | Feature | What |
 |---|---|---|
@@ -76,17 +76,18 @@ Every Live row was checked against api.routerhouse.xyz on 2026-12-12.
 | **Live** | Webhooks | Signed `order.filled`, `order.failed` and `order.expired` events, retries and a delivery log |
 | **Live** | Launchpad data API | `/v1/launchpad/*`: a token's trades, candles and holders, with `coverage` per chain |
 | **Live** | Solana | DEEP (DeepSwap, DEEP Curve), Raydium and Meteora; the Solana integrator fee; sell all and get the account deposit back (`closeInputAccount`) |
+| **Live** | EVM integrator fee | Base, BNB Chain and Robinhood Chain: your app fee, 1..100 bps (`integratorFeeBps` + `integrator`), paid to you in the same transaction |
 | **Live** | Live demos | Working swap apps on [demo.routerhouse.xyz](https://demo.routerhouse.xyz): your own wallet signs |
 | **Live** | Telegram bot | [@routerhousebot](https://t.me/routerhousebot): quotes, chains and live status |
 | **Live** | Founding integrators | The first 25 apps: 30 days of router fees paid back as a rebate and a 20 % referral share for the first year (both booked from day one, paid when payouts open) |
 | **Soon** | Ethereum and Arbitrum | Swaps open after the RouterHouse router is switched on there |
 | **Soon** | Gasless Solana sells | Running in the RouterHouse Solana service today. An option for it on api.routerhouse.xyz comes next |
-| **Soon** | EVM integrator fee | Opens with the RouterHouse router v2 (the SDK answers `NOT_OPEN_YET` meanwhile) |
+| **Soon** | Integrator fee on Kinetiq Elysium and Anubis | Opens with the RouterHouse router v2 on those chains (the SDK answers `NOT_OPEN_YET` there meanwhile) |
 | **Soon** | Cross-chain orders | Built, not open |
 | **Soon** | Signed limit orders and DCA | Built, not open |
 | **Soon** | x402 pay per call | Built, switched off |
 | **Soon** | RouterHouse Wallet | Not open yet |
-| **Live** | npm packages | `@routerhouse/sdk`, `@routerhouse/react`, `@routerhouse/widget`, `@routerhouse/react-native`, `@routerhouse/mcp`, `routerhouse` (CLI) and `create-routerhouse`, v0.2.1 on npm (`@routerhouse/stealth` stays unpublished) |
+| **Live** | npm packages | Version 0.3.0 on npm ([npmjs.com/org/routerhouse](https://www.npmjs.com/org/routerhouse)): `npm i @routerhouse/sdk`, `npx routerhouse`, `npm create routerhouse@latest` |
 
 ### Quick start
 
@@ -104,7 +105,7 @@ The answer holds the chosen route, `venues[]` (every venue compared, sorted on `
 curl https://api.routerhouse.xyz/v1/chains
 ```
 
-SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages under [@routerhouse](https://www.npmjs.com/org/routerhouse), v0.2.1). Swap apps you can copy (template repo): [examples](https://github.com/routerhouse/examples). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
+SDKs, CLI, widget and starters: [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk) (npm packages under [@routerhouse](https://www.npmjs.com/org/routerhouse), v0.3.0). Swap apps you can copy (template repo): [examples](https://github.com/routerhouse/examples). The OpenAPI 3.1 spec is at [api.routerhouse.xyz/openapi.json](https://api.routerhouse.xyz/openapi.json).
 
 Try it running: every example works live on [demo.routerhouse.xyz](https://demo.routerhouse.xyz), and the [Telegram bot](https://t.me/routerhousebot) answers quotes. Venues can apply to be routed: [list your venue](https://app.routerhouse.xyz/list/). Paying never changes routes.
 
